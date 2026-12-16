@@ -114,7 +114,7 @@
 
   <header>
     <h1>Diogo Ribeiro Vassalo de Abreu</h1>
-    <div class="headline">Software Engineer <span class="sep">|</span> M.Sc. in Computer Engineering (thesis submitted, defence pending)</div>
+    <div class="headline">Software Engineer <span class="sep">|</span> M.Sc. in Computer Engineering</div>
     <div class="contact">
       Esposende, Braga, Portugal
       <span class="sep">|</span> +351 938 328 366
@@ -130,7 +130,7 @@
 
   <section>
     <h2>Summary</h2>
-    <div class="desc">Computer Engineering graduate from the University of Minho, completing an M.Sc. in Advanced Computing &amp; Language Engineering with the thesis submitted and the public defence pending. Strong background in backend systems, language engineering (parsers, language servers, static analysis), concurrency, distributed architectures and high-performance computing. Experienced in Java, Python and systems programming (C/C++) through demanding academic and personal projects. Particularly interested in <b>backend engineering, distributed systems, programming languages and cloud-native systems</b>, with a growing interest in AI applications.</div>
+    <div class="desc">Computer Engineer with an M.Sc. in Advanced Computing &amp; Language Engineering from the University of Minho. Strong background in backend systems, language engineering (parsers, language servers, static analysis), concurrency, distributed architectures and high-performance computing. Experienced in Java, Python and systems programming (C/C++) through demanding academic and personal projects. Particularly interested in <b>backend engineering, distributed systems, programming languages and cloud-native systems</b>, with a growing interest in AI applications.</div>
   </section>
 
   <section>
@@ -142,17 +142,11 @@
       </div>
       <div class="subrow">
         <span>M.Sc. in Computer Engineering — Advanced Computing &amp; Language Engineering</span>
-        <span>Sep 2024 - Present</span>
+        <span>Sep 2024 - Dec 2026</span>
       </div>
       <div class="row thesis">
-        <span class="left">Master's Thesis — VS Code extension for the Alloy 6 specification language <span class="muted">(submitted)</span></span>
-        <span class="right">Java, TypeScript, LSP, DAP, D3.js</span>
+        <span>Dissertation grade: <b>17/20</b></span>
       </div>
-      <ul class="compact">
-        <li>Custom Java language server implementing the Language Server Protocol (LSP) for Alloy 6 specifications.</li>
-        <li>Debugger integration through the Debug Adapter Protocol (DAP) and interactive D3.js visualisation of model instances.</li>
-        <li>Full VS Code extension development, from client integration to packaging.</li>
-      </ul>
     </div>
     <div class="entry">
       <div class="row">
@@ -171,13 +165,26 @@
 
     <div class="entry">
       <div class="row">
+        <span class="left">M.Sc. Dissertation — VS Code Extension for Alloy 6</span>
+        <span class="right">Java, TypeScript, LSP, DAP, D3.js</span>
+      </div>
+      <ul class="compact">
+        <li>Custom Java language server implementing the Language Server Protocol (LSP) for the Alloy 6 specification language.</li>
+        <li>Debugger integration through the Debug Adapter Protocol (DAP) and interactive D3.js visualisation of model instances.</li>
+        <li>Full VS Code extension development, from client integration to packaging.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
         <span class="left">Payments Ledger &amp; Fraud Rule Engine</span>
-        <span class="right">Java, PostgreSQL, Redis, Docker</span>
+        <span class="right">Java 21, PostgreSQL, jOOQ, Flyway, Redis, Docker</span>
       </div>
       <ul class="compact">
         <li>Built a double-entry payments ledger with concurrency-safe transfers.</li>
         <li>Designed a custom fraud-rule language and wrote its parser and rule-evaluation engine.</li>
-        <li>Benchmarked under contention and achieved a <b>37% performance improvement</b>; covered with automated tests.</li>
+        <li>Benchmarked pessimistic vs optimistic locking under contention: pessimistic was <b>~37% faster with zero errors</b>; decisions documented in ADRs.</li>
+        <li>Integration tests against real PostgreSQL/Redis (Testcontainers, Spock), randomized concurrency tests and CI with GitHub Actions.</li>
       </ul>
     </div>
 
@@ -235,7 +242,7 @@
       <tr><td class="cat">Languages</td><td>Java, Python, C, C++, JavaScript/TypeScript, Haskell, SQL</td></tr>
       <tr><td class="cat">Frameworks &amp; Technologies</td><td>Node.js, Express, FastAPI, Vue.js, REST APIs, RabbitMQ, LSP/DAP, D3.js, spaCy, RDF/SPARQL/OWL, OpenMP, CUDA</td></tr>
       <tr><td class="cat">Databases</td><td>PostgreSQL, Redis, MySQL, GraphDB</td></tr>
-      <tr><td class="cat">Tools</td><td>Git, Docker, Kubernetes, Linux, Make</td></tr>
+      <tr><td class="cat">Tools</td><td>Git, GitHub Actions, Docker, Kubernetes, Linux, Make</td></tr>
     </table>
   </section>
 
